@@ -26,4 +26,4 @@ Report bugs in [Rivetsoft Apps issues](https://github.com/rivetsoft/apps/issues)
 
 ## Follow along
 
-[Bluesky](https://bsky.app/profile/rivetsoft.org) · [X](https://x.com/rivetsoft) · [YouTube](https://www.youtube.com/@rivetsoft)
+[Discord](https://discord.gg/MJ39vuUZ6u) · [Bluesky](https://bsky.app/profile/rivetsoft.org) · [X](https://x.com/rivetsoft) · [YouTube](https://www.youtube.com/@rivetsoft)
